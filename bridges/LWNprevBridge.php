@@ -17,7 +17,7 @@ class LWNprevBridge extends BridgeAbstract
         return self::URI . 'free/bigpage';
     }
 
-    public function collectData()
+    public function collectData(): void
     {
         // Because the LWN page is written in loose HTML and not XHTML,
         // Simple HTML Dom is not accurate enough for the job
