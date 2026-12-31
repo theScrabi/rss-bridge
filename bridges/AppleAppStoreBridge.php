@@ -17,21 +17,6 @@ class AppleAppStoreBridge extends BridgeAbstract
             'required'  => true,
             'exampleValue'  => '310633997',
         ],
-        // 'p' => [
-        //     'name'  => 'Platform',
-        //     'type'  => 'list',
-        //     'values'    => [
-        //         'iPad'  => 'ipad',
-        //         'iPhone'    => 'iphone',
-        //         'Mac'   => 'mac',
-        //         'Web'   => 'web',
-        //         'Apple TV'  => 'appletv',
-        //     ],
-        //     'defaultValue'  => 'mac',
-        // ],
-        # The platform parameter is currently not used in the URL construction,
-        # but it may be useful for future enhancements or for filtering version
-        # history based on platform-specific releases.
         'p' => [
             'name'  => 'Platform',
             'type'  => 'list',

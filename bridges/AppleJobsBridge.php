@@ -24,7 +24,7 @@ class AppleJobsBridge extends BridgeAbstract
         ],
     ]];
 
-    public function collectData()
+    public function collectData(): void
     {
         $html = getContents($this->getURI());
 
@@ -72,7 +72,7 @@ class AppleJobsBridge extends BridgeAbstract
         }
     }
 
-    public function getURI()
+    public function getURI(): String
     {
         $query = array_filter([
             'location' => $this->getInput('location'),
@@ -84,7 +84,7 @@ class AppleJobsBridge extends BridgeAbstract
         return self::URI . '/' . $this->getLocale() . '/search?' . http_build_query($query);
     }
 
-    public function getName()
+    public function getName(): String
     {
         $key = $this->getInput('key');
         return $key ? self::NAME . ': ' . $key : parent::getName();

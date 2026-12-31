@@ -47,7 +47,7 @@ class GoogleCareersBridge extends BridgeAbstract
         ],
     ]];
 
-    public function collectData()
+    public function collectData(): void
     {
         $html = getContents($this->getURI());
 
@@ -93,7 +93,7 @@ class GoogleCareersBridge extends BridgeAbstract
         }
     }
 
-    public function getURI()
+    public function getURI(): String
     {
         $params = array_filter([
             'q' => $this->getInput('q'),
@@ -116,7 +116,7 @@ class GoogleCareersBridge extends BridgeAbstract
         return self::URI . '?' . implode('&', $query);
     }
 
-    public function getName()
+    public function getName(): String
     {
         $location = $this->getInput('location');
         return $location ? self::NAME . ': ' . $location : parent::getName();
